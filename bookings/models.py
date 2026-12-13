@@ -2,7 +2,7 @@ from django.db import models
 from django.contrib.auth.models import User
 from events.models import Event
 
-# Create your models here.
+
 class Booking(models.Model):
     user = models.ForeignKey(
         User,
@@ -15,6 +15,8 @@ class Booking(models.Model):
         )
 
     number_of_tickets = models.PositiveIntegerField()
+
+    total_price = models.DecimalField(max_digits=10, decimal_places=2)
 
     booking_date = models.DateTimeField(auto_now_add=True)
 
