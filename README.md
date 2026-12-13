@@ -46,19 +46,52 @@ A full-stack event ticket booking application built with **Django REST Framework
 
 ## Project Structure
 
-```text
 Event-booking/
+│
 ├── accounts/
+│   ├── migrations/
+│   ├── serializers.py
+│   ├── tests.py
+│   ├── urls.py
+│   └── views.py
+│
 ├── bookings/
+│   ├── migrations/
+│   ├── models.py
+│   ├── serializers.py
+│   ├── tests.py
+│   ├── urls.py
+│   └── views.py
+│
 ├── events/
+│   ├── migrations/
+│   ├── models.py
+│   ├── serializers.py
+│   ├── tests.py
+│   ├── urls.py
+│   └── views.py
+│
 ├── config/
+│
 ├── frontend/
+│   ├── public/
 │   ├── src/
-│   └── package.json
-├── manage.py
+│   │   ├── assets/
+│   │   ├── components/
+│   │   ├── pages/
+│   │   ├── api.js
+│   │   ├── App.jsx
+│   │   └── main.jsx
+│   ├── package.json
+│   └── vite.config.js
+│
+├── prompts/
+├── screenshots/
+├── .gitignore
+├── README.md
+├── AI_Usage_Reflection.md
 ├── requirements.txt
-└── README.md
-```
+└── manage.py
 
 ## Installation and Setup
 
