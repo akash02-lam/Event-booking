@@ -46,6 +46,8 @@ A full-stack event ticket booking application built with **Django REST Framework
 
 ## Project Structure
 
+```text
+
 Event-booking/
 │
 ├── accounts/
@@ -92,6 +94,8 @@ Event-booking/
 ├── AI_Usage_Reflection.md
 ├── requirements.txt
 └── manage.py
+
+```
 
 ## Installation and Setup
 
